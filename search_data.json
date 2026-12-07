@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 12:56:40",
+  "generated_at": "2026-12-08 05:36:44",
   "months": [
     "202612",
     "202611",
@@ -8,7 +8,7 @@
     "202608",
     "202607"
   ],
-  "total": 4194,
+  "total": 4256,
   "deals": [
     {
       "region": "하남 망월동",
@@ -44,6 +44,18 @@
       "date": "2026-11-04",
       "reported_date": "2026-12-05",
       "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 망월동",
+      "apt": "미사강변 골든 센트로",
+      "area": 84.77,
+      "pyeong": 36,
+      "floor": "24",
+      "amount": 101000,
+      "date": "2026-11-30",
+      "reported_date": "2026-12-08",
+      "direct": true,
       "canceled": false
     },
     {
@@ -288,6 +300,18 @@
     },
     {
       "region": "하남 망월동",
+      "apt": "미사역호반써밋",
+      "area": 99.888,
+      "pyeong": 40,
+      "floor": "20",
+      "amount": 149500,
+      "date": "2026-11-14",
+      "reported_date": "2026-12-08",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 망월동",
       "apt": "미사강변한신휴플러스",
       "area": 74.61,
       "pyeong": 31,
@@ -336,6 +360,18 @@
     },
     {
       "region": "하남 망월동",
+      "apt": "미사강변루나리움",
+      "area": 84.98,
+      "pyeong": 35,
+      "floor": "28",
+      "amount": 138000,
+      "date": "2026-11-10",
+      "reported_date": "2026-12-08",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 망월동",
       "apt": "미사역파라곤",
       "area": 102.8615,
       "pyeong": 39,
@@ -343,6 +379,18 @@
       "amount": 162000,
       "date": "2026-11-09",
       "reported_date": "2026-11-11",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 망월동",
+      "apt": "미사강변 파크뷰",
+      "area": 84.92,
+      "pyeong": 34,
+      "floor": "2",
+      "amount": 123500,
+      "date": "2026-11-09",
+      "reported_date": "2026-12-08",
       "direct": false,
       "canceled": false
     },
@@ -3480,6 +3528,18 @@
     },
     {
       "region": "용인 상현동",
+      "apt": "광교더힐",
+      "area": 84.97,
+      "pyeong": 33,
+      "floor": "4",
+      "amount": 120000,
+      "date": "2026-12-07",
+      "reported_date": "2026-12-08",
+      "direct": true,
+      "canceled": false
+    },
+    {
+      "region": "용인 상현동",
       "apt": "심곡마을광교힐스테이트",
       "area": 101.0939,
       "pyeong": 39,
@@ -3499,6 +3559,18 @@
       "amount": 85000,
       "date": "2026-12-02",
       "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "용인 상현동",
+      "apt": "상현마을현대성우1차",
+      "area": 84.7329,
+      "pyeong": 33,
+      "floor": "3",
+      "amount": 104000,
+      "date": "2026-11-27",
+      "reported_date": "2026-12-08",
       "direct": false,
       "canceled": false
     },
@@ -3739,6 +3811,18 @@
       "amount": 93000,
       "date": "2026-11-21",
       "reported_date": "2026-12-04",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "용인 상현동",
+      "apt": "광교쌍용포레듀엔(2-C)",
+      "area": 84.849,
+      "pyeong": 33,
+      "floor": "13",
+      "amount": 87000,
+      "date": "2026-11-21",
+      "reported_date": "2026-12-08",
       "direct": false,
       "canceled": false
     },
@@ -5921,6 +6005,18 @@
       "pyeong": 35,
       "floor": "6",
       "amount": 91000,
+      "date": "2026-09-23",
+      "reported_date": "2026-10-20",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "용인 상현동",
+      "apt": "SM트윈빌(101동)",
+      "area": 160.93,
+      "pyeong": 65,
+      "floor": "2",
+      "amount": 74000,
       "date": "2026-09-23",
       "reported_date": "2026-10-20",
       "direct": false,
@@ -9852,6 +9948,18 @@
     },
     {
       "region": "인천 연수동",
+      "apt": "유천",
+      "area": 84.87,
+      "pyeong": 31,
+      "floor": "1",
+      "amount": 33000,
+      "date": "2026-11-25",
+      "reported_date": "2026-12-08",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 연수동",
       "apt": "대동",
       "area": 52.14,
       "pyeong": 22,
@@ -12516,6 +12624,198 @@
     },
     {
       "region": "인천 송도동",
+      "apt": "송도풍림아이원1단지",
+      "area": 84.7167,
+      "pyeong": 34,
+      "floor": "14",
+      "amount": 61500,
+      "date": "2026-12-01",
+      "reported_date": "2026-12-01",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "e편한세상송도",
+      "area": 84.4163,
+      "pyeong": 34,
+      "floor": "23",
+      "amount": 67500,
+      "date": "2026-12-04",
+      "reported_date": "2026-12-04",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "글로벌캠퍼스푸르지오",
+      "area": 115.98,
+      "pyeong": 47,
+      "floor": "11",
+      "amount": 86000,
+      "date": "2026-12-02",
+      "reported_date": "2026-12-02",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도더샵하버뷰(D13)",
+      "area": 118.459,
+      "pyeong": 48,
+      "floor": "32",
+      "amount": 140000,
+      "date": "2026-12-02",
+      "reported_date": "2026-12-02",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도오션파크베르디움",
+      "area": 84.847,
+      "pyeong": 34,
+      "floor": "22",
+      "amount": 65200,
+      "date": "2026-12-06",
+      "reported_date": "2026-12-06",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "e편한세상송도",
+      "area": 70.5618,
+      "pyeong": 29,
+      "floor": "25",
+      "amount": 58800,
+      "date": "2026-12-02",
+      "reported_date": "2026-12-02",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "호반써밋송도",
+      "area": 84.7005,
+      "pyeong": 34,
+      "floor": "32",
+      "amount": 67000,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도SKVIEW",
+      "area": 84.8146,
+      "pyeong": 34,
+      "floor": "19",
+      "amount": 53000,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "랜드마크시티센트럴더샵",
+      "area": 84.7966,
+      "pyeong": 34,
+      "floor": "48",
+      "amount": 65500,
+      "date": "2026-12-04",
+      "reported_date": "2026-12-04",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "e편한세상송도",
+      "area": 70.5618,
+      "pyeong": 29,
+      "floor": "2",
+      "amount": 55800,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도한진해모로",
+      "area": 84.9574,
+      "pyeong": 34,
+      "floor": "7",
+      "amount": 67500,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도더샵센트럴시티",
+      "area": 59.97,
+      "pyeong": 24,
+      "floor": "20",
+      "amount": 72000,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "e편한세상송도",
+      "area": 84.4163,
+      "pyeong": 34,
+      "floor": "10",
+      "amount": 63000,
+      "date": "2026-12-04",
+      "reported_date": "2026-12-04",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도SK뷰센트럴",
+      "area": 84.6566,
+      "pyeong": 34,
+      "floor": "29",
+      "amount": 94500,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "랜드마크시티센트럴더샵",
+      "area": 84.8166,
+      "pyeong": 34,
+      "floor": "42",
+      "amount": 64000,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "e편한세상송도",
+      "area": 84.4163,
+      "pyeong": 34,
+      "floor": "23",
+      "amount": 67500,
+      "date": "2026-12-04",
+      "reported_date": "2026-12-04",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
       "apt": "더샵그린스퀘어",
       "area": 98.2428,
       "pyeong": 40,
@@ -12595,6 +12895,90 @@
       "amount": 81500,
       "date": "2026-12-01",
       "reported_date": "2026-12-01",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도아메리칸타운아이파크",
+      "area": 84.4661,
+      "pyeong": 34,
+      "floor": "30",
+      "amount": 88000,
+      "date": "2026-11-29",
+      "reported_date": "2026-11-29",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도에듀포레푸르지오",
+      "area": 72.217,
+      "pyeong": 29,
+      "floor": "33",
+      "amount": 69800,
+      "date": "2026-11-30",
+      "reported_date": "2026-11-30",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "더샵엑스포9단지",
+      "area": 84.9871,
+      "pyeong": 34,
+      "floor": "7",
+      "amount": 77000,
+      "date": "2026-11-29",
+      "reported_date": "2026-11-29",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도아트윈푸르지오",
+      "area": 84.98,
+      "pyeong": 34,
+      "floor": "33",
+      "amount": 81000,
+      "date": "2026-11-28",
+      "reported_date": "2026-11-28",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도SK뷰센트럴",
+      "area": 84.6566,
+      "pyeong": 34,
+      "floor": "14",
+      "amount": 90000,
+      "date": "2026-11-26",
+      "reported_date": "2026-11-26",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "랜드마크시티센트럴더샵",
+      "area": 84.7966,
+      "pyeong": 34,
+      "floor": "16",
+      "amount": 63800,
+      "date": "2026-11-26",
+      "reported_date": "2026-11-26",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도오션파크베르디움",
+      "area": 84.9128,
+      "pyeong": 34,
+      "floor": "17",
+      "amount": 63000,
+      "date": "2026-11-26",
+      "reported_date": "2026-11-26",
       "direct": false,
       "canceled": false
     },
@@ -12708,6 +13092,18 @@
     },
     {
       "region": "인천 송도동",
+      "apt": "더샵그린워크1차",
+      "area": 84.8682,
+      "pyeong": 34,
+      "floor": "18",
+      "amount": 84000,
+      "date": "2026-11-30",
+      "reported_date": "2026-11-30",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
       "apt": "더샵송도프라임뷰20BL",
       "area": 107.44,
       "pyeong": 44,
@@ -12775,6 +13171,18 @@
       "amount": 59300,
       "date": "2026-11-27",
       "reported_date": "2026-11-27",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "더샵그린워크1차",
+      "area": 84.3408,
+      "pyeong": 34,
+      "floor": "24",
+      "amount": 83000,
+      "date": "2026-11-30",
+      "reported_date": "2026-11-30",
       "direct": false,
       "canceled": false
     },
@@ -12864,6 +13272,18 @@
     },
     {
       "region": "인천 송도동",
+      "apt": "송도더샵하버뷰(D14)",
+      "area": 116.317,
+      "pyeong": 47,
+      "floor": "4",
+      "amount": 108200,
+      "date": "2026-11-21",
+      "reported_date": "2026-11-21",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
       "apt": "송도SKVIEW",
       "area": 75.618,
       "pyeong": 31,
@@ -12929,6 +13349,18 @@
       "pyeong": 34,
       "floor": "4",
       "amount": 62000,
+      "date": "2026-11-27",
+      "reported_date": "2026-11-27",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "글로벌캠퍼스푸르지오",
+      "area": 101.25,
+      "pyeong": 41,
+      "floor": "3",
+      "amount": 81000,
       "date": "2026-11-27",
       "reported_date": "2026-11-27",
       "direct": false,
@@ -13051,6 +13483,30 @@
       "amount": 85000,
       "date": "2026-11-14",
       "reported_date": "2026-11-14",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "더샵송도프라임뷰20BL",
+      "area": 84.83,
+      "pyeong": 34,
+      "floor": "29",
+      "amount": 104300,
+      "date": "2026-11-23",
+      "reported_date": "2026-11-23",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도웰카운티3단지",
+      "area": 76.24,
+      "pyeong": 31,
+      "floor": "5",
+      "amount": 73000,
+      "date": "2026-11-21",
+      "reported_date": "2026-11-21",
       "direct": false,
       "canceled": false
     },
@@ -13435,6 +13891,18 @@
       "amount": 98500,
       "date": "2026-11-14",
       "reported_date": "2026-11-14",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
+      "apt": "송도더샵퍼스트파크F14BL",
+      "area": 68.72,
+      "pyeong": 28,
+      "floor": "22",
+      "amount": 102000,
+      "date": "2026-11-20",
+      "reported_date": "2026-11-20",
       "direct": false,
       "canceled": false
     },
@@ -21348,6 +21816,18 @@
     },
     {
       "region": "인천 송도동",
+      "apt": "더샵그린스퀘어",
+      "area": 84.8669,
+      "pyeong": 34,
+      "floor": "35",
+      "amount": 81000,
+      "date": "2026-08-08",
+      "reported_date": "2026-08-08",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "인천 송도동",
       "apt": "디에트르송도시그니처뷰",
       "area": 114.9815,
       "pyeong": 47,
@@ -29136,6 +29616,18 @@
     },
     {
       "region": "의왕 내손동",
+      "apt": "반도보라빌리지2",
+      "area": 84.805,
+      "pyeong": 34,
+      "floor": "8",
+      "amount": 74000,
+      "date": "2026-12-03",
+      "reported_date": "2026-12-03",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "의왕 내손동",
       "apt": "의왕내손e편한세상",
       "area": 84.92,
       "pyeong": 34,
@@ -29179,6 +29671,18 @@
       "amount": 153500,
       "date": "2026-11-20",
       "reported_date": "2026-11-20",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "의왕 내손동",
+      "apt": "의왕내손e편한세상",
+      "area": 84.761,
+      "pyeong": 34,
+      "floor": "8",
+      "amount": 124000,
+      "date": "2026-11-21",
+      "reported_date": "2026-11-21",
       "direct": false,
       "canceled": false
     },
@@ -31189,6 +31693,18 @@
     {
       "region": "강동 고덕동",
       "apt": "고덕그라시움",
+      "area": 59.785,
+      "pyeong": 25,
+      "floor": "11",
+      "amount": 208000,
+      "date": "2026-11-24",
+      "reported_date": "2026-11-24",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 고덕동",
+      "apt": "고덕그라시움",
       "area": 59.052,
       "pyeong": 25,
       "floor": "16",
@@ -31291,6 +31807,18 @@
       "amount": 189000,
       "date": "2026-11-06",
       "reported_date": "2026-11-06",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 고덕동",
+      "apt": "아남1",
+      "area": 84.91,
+      "pyeong": 38,
+      "floor": "3",
+      "amount": 152000,
+      "date": "2026-11-10",
+      "reported_date": "2026-11-10",
       "direct": false,
       "canceled": false
     },
@@ -32196,6 +32724,18 @@
     },
     {
       "region": "강동 명일동",
+      "apt": "고덕주공9",
+      "area": 83.34,
+      "pyeong": 32,
+      "floor": "7",
+      "amount": 169500,
+      "date": "2026-11-26",
+      "reported_date": "2026-11-26",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 명일동",
       "apt": "중앙",
       "area": 82.54,
       "pyeong": 40,
@@ -32239,6 +32779,30 @@
       "amount": 126000,
       "date": "2026-11-21",
       "reported_date": "2026-11-21",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 명일동",
+      "apt": "한양",
+      "area": 106.64,
+      "pyeong": 38,
+      "floor": "8",
+      "amount": 227000,
+      "date": "2026-11-20",
+      "reported_date": "2026-11-20",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 명일동",
+      "apt": "명일지에스아파트",
+      "area": 59.79,
+      "pyeong": 32,
+      "floor": "11",
+      "amount": 128500,
+      "date": "2026-11-13",
+      "reported_date": "2026-11-13",
       "direct": false,
       "canceled": false
     },
@@ -32297,6 +32861,18 @@
       "pyeong": 32,
       "floor": "9",
       "amount": 129500,
+      "date": "2026-11-07",
+      "reported_date": "2026-11-07",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 명일동",
+      "apt": "명일지에스아파트",
+      "area": 84.9,
+      "pyeong": 45,
+      "floor": "4",
+      "amount": 146500,
       "date": "2026-11-07",
       "reported_date": "2026-11-07",
       "direct": false,
@@ -32832,6 +33408,18 @@
     },
     {
       "region": "강동 명일동",
+      "apt": "고덕삼환아파트",
+      "area": 84.644,
+      "pyeong": 31,
+      "floor": "6",
+      "amount": 162000,
+      "date": "2026-08-28",
+      "reported_date": "2026-08-28",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 명일동",
       "apt": "고덕주공9",
       "area": 83.52,
       "pyeong": 32,
@@ -33295,6 +33883,18 @@
       "amount": 99500,
       "date": "2026-11-26",
       "reported_date": "2026-11-26",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "강동 상일동",
+      "apt": "고덕자이",
+      "area": 84.445,
+      "pyeong": 33,
+      "floor": "19",
+      "amount": 208000,
+      "date": "2026-11-12",
+      "reported_date": "2026-11-12",
       "direct": false,
       "canceled": false
     },
@@ -34207,6 +34807,30 @@
       "amount": 227000,
       "date": "2026-07-03",
       "reported_date": "2026-07-03",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 신장동",
+      "apt": "성원상떼빌",
+      "area": 34.2,
+      "pyeong": 20,
+      "floor": "16",
+      "amount": 19500,
+      "date": "2026-12-07",
+      "reported_date": "2026-12-07",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 신장동",
+      "apt": "명지캐럿(108동)",
+      "area": 84.037,
+      "pyeong": 46,
+      "floor": "7",
+      "amount": 79000,
+      "date": "2026-12-04",
+      "reported_date": "2026-12-04",
       "direct": false,
       "canceled": false
     },
@@ -35165,6 +35789,18 @@
       "pyeong": 23,
       "floor": "5",
       "amount": 75500,
+      "date": "2026-09-18",
+      "reported_date": "2026-09-18",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 신장동",
+      "apt": "하남두산위브파크",
+      "area": 153.67,
+      "pyeong": 83,
+      "floor": "18",
+      "amount": 110000,
       "date": "2026-09-18",
       "reported_date": "2026-09-18",
       "direct": false,
@@ -37776,6 +38412,18 @@
     },
     {
       "region": "하남 덕풍동",
+      "apt": "하남덕풍역파크어울림",
+      "area": 59.9634,
+      "pyeong": 26,
+      "floor": "7",
+      "amount": 75000,
+      "date": "2026-11-12",
+      "reported_date": "2026-11-12",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 덕풍동",
       "apt": "하남자이",
       "area": 84.99,
       "pyeong": 33,
@@ -40243,6 +40891,18 @@
       "amount": 83000,
       "date": "2026-11-02",
       "reported_date": "2026-11-02",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 풍산동",
+      "apt": "이편한세상미사",
+      "area": 84.94,
+      "pyeong": 34,
+      "floor": "27",
+      "amount": 129000,
+      "date": "2026-10-30",
+      "reported_date": "2026-10-30",
       "direct": false,
       "canceled": false
     },
@@ -43320,6 +43980,18 @@
     },
     {
       "region": "하남 학암동",
+      "apt": "위례 센트로엘",
+      "area": 98.7995,
+      "pyeong": 39,
+      "floor": "11",
+      "amount": 214000,
+      "date": "2026-11-10",
+      "reported_date": "2026-11-10",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 학암동",
       "apt": "플로리체위례",
       "area": 95.987,
       "pyeong": 38,
@@ -44119,6 +44791,18 @@
       "amount": 156000,
       "date": "2026-11-14",
       "reported_date": "2026-11-14",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "하남 선동",
+      "apt": "미사강변 센트리버",
+      "area": 59.91,
+      "pyeong": 25,
+      "floor": "14",
+      "amount": 121000,
+      "date": "2026-11-07",
+      "reported_date": "2026-11-07",
       "direct": false,
       "canceled": false
     },
@@ -45024,6 +45708,54 @@
     },
     {
       "region": "시흥 정왕동",
+      "apt": "미주",
+      "area": 59.91,
+      "pyeong": 24,
+      "floor": "6",
+      "amount": 25000,
+      "date": "2026-12-04",
+      "reported_date": "2026-12-04",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "시흥 정왕동",
+      "apt": "호반써밋더프라임",
+      "area": 84.7402,
+      "pyeong": 35,
+      "floor": "2",
+      "amount": 39700,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "시흥 정왕동",
+      "apt": "주공3",
+      "area": 59.67,
+      "pyeong": 25,
+      "floor": "3",
+      "amount": 19500,
+      "date": "2026-12-04",
+      "reported_date": "2026-12-04",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "시흥 정왕동",
+      "apt": "시흥금강펜테리움오션베이",
+      "area": 59.9879,
+      "pyeong": 24,
+      "floor": "9",
+      "amount": 34750,
+      "date": "2026-12-05",
+      "reported_date": "2026-12-05",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "시흥 정왕동",
       "apt": "신동아",
       "area": 84.883,
       "pyeong": 32,
@@ -45055,6 +45787,18 @@
       "amount": 17800,
       "date": "2026-12-01",
       "reported_date": "2026-12-01",
+      "direct": false,
+      "canceled": false
+    },
+    {
+      "region": "시흥 정왕동",
+      "apt": "시흥금강펜테리움오션베이",
+      "area": 84.9133,
+      "pyeong": 33,
+      "floor": "29",
+      "amount": 47000,
+      "date": "2026-11-25",
+      "reported_date": "2026-11-25",
       "direct": false,
       "canceled": false
     },
@@ -50355,6 +51099,11 @@
       "vlRat": "201.92",
       "bcRat": "15.04"
     },
+    "미사강변 골든 센트로": {
+      "buildYear": 2014,
+      "vlRat": "219.755",
+      "bcRat": "14.66"
+    },
     "미사강변스타힐스아파트": {
       "buildYear": 2016,
       "vlRat": "219.5",
@@ -50369,11 +51118,6 @@
       "buildYear": 2016,
       "vlRat": "209.61",
       "bcRat": "17.35"
-    },
-    "미사강변 골든 센트로": {
-      "buildYear": 2014,
-      "vlRat": "219.755",
-      "bcRat": "14.66"
     },
     "미사강변트래지안": {
       "buildYear": 2015,
@@ -50410,6 +51154,11 @@
       "vlRat": "217.73",
       "bcRat": "15.57"
     },
+    "광교더힐": {
+      "buildYear": 2014,
+      "vlRat": "151.19",
+      "bcRat": "10.33"
+    },
     "심곡마을광교힐스테이트": {
       "buildYear": 2009,
       "vlRat": "199.36",
@@ -50419,6 +51168,11 @@
       "buildYear": 2002,
       "vlRat": "247.18",
       "bcRat": "17.01"
+    },
+    "상현마을현대성우1차": {
+      "buildYear": 2001,
+      "vlRat": "193.7",
+      "bcRat": "14.63"
     },
     "동일스위트": {
       "buildYear": 2001,
@@ -50495,6 +51249,11 @@
       "vlRat": "249.94",
       "bcRat": "20.37"
     },
+    "광교쌍용포레듀엔(2-C)": {
+      "buildYear": 2001,
+      "vlRat": "248.3",
+      "bcRat": "20.26"
+    },
     "성복역리버파크": {
       "buildYear": 1998,
       "vlRat": "248.15",
@@ -50504,11 +51263,6 @@
       "buildYear": 2012,
       "vlRat": "165.30996",
       "bcRat": "12.065902"
-    },
-    "광교더힐": {
-      "buildYear": 2014,
-      "vlRat": "151.19",
-      "bcRat": "10.33"
     },
     "용인수지휴엔하임": {
       "buildYear": 2016,
@@ -50550,11 +51304,6 @@
       "vlRat": "270.8",
       "bcRat": "20.97"
     },
-    "광교쌍용포레듀엔(2-C)": {
-      "buildYear": 2001,
-      "vlRat": "248.3",
-      "bcRat": "20.26"
-    },
     "광교마을46-1단지광교스타클래스": {
       "buildYear": 2011,
       "vlRat": "194.17",
@@ -50564,11 +51313,6 @@
       "buildYear": 2006,
       "vlRat": "248.82",
       "bcRat": "20.17"
-    },
-    "상현마을현대성우1차": {
-      "buildYear": 2001,
-      "vlRat": "193.7",
-      "bcRat": "14.63"
     },
     "서원마을3단지아이파크": {
       "buildYear": 2002,
@@ -50750,17 +51494,67 @@
       "vlRat": "116.49",
       "bcRat": "11.65"
     },
+    "송도풍림아이원1단지": {
+      "buildYear": 2005,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "e편한세상송도": {
+      "buildYear": 2018,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "글로벌캠퍼스푸르지오": {
+      "buildYear": 2013,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "송도더샵하버뷰(D13)": {
+      "buildYear": 2011,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "송도오션파크베르디움": {
+      "buildYear": 2020,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "호반써밋송도": {
+      "buildYear": 2023,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "송도SKVIEW": {
+      "buildYear": 2019,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "랜드마크시티센트럴더샵": {
+      "buildYear": 2020,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "송도한진해모로": {
+      "buildYear": 2006,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "송도더샵센트럴시티": {
+      "buildYear": 2018,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "송도SK뷰센트럴": {
+      "buildYear": 2020,
+      "vlRat": "",
+      "bcRat": ""
+    },
     "더샵그린스퀘어": {
       "buildYear": 2014,
       "vlRat": "",
       "bcRat": ""
     },
     "송도풍림아이원4단지": {
-      "buildYear": 2005,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "송도풍림아이원1단지": {
       "buildYear": 2005,
       "vlRat": "",
       "bcRat": ""
@@ -50775,28 +51569,33 @@
       "vlRat": "",
       "bcRat": ""
     },
-    "랜드마크시티센트럴더샵": {
-      "buildYear": 2020,
-      "vlRat": "",
-      "bcRat": ""
-    },
     "인천송도힐스테이트6단지": {
       "buildYear": 2011,
       "vlRat": "",
       "bcRat": ""
     },
-    "베르디움더퍼스트": {
-      "buildYear": 2017,
+    "송도아메리칸타운아이파크": {
+      "buildYear": 2018,
       "vlRat": "",
       "bcRat": ""
     },
-    "e편한세상송도": {
-      "buildYear": 2018,
+    "송도에듀포레푸르지오": {
+      "buildYear": 2016,
       "vlRat": "",
       "bcRat": ""
     },
     "더샵엑스포9단지": {
       "buildYear": 2009,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "송도아트윈푸르지오": {
+      "buildYear": 2015,
+      "vlRat": "",
+      "bcRat": ""
+    },
+    "베르디움더퍼스트": {
+      "buildYear": 2017,
       "vlRat": "",
       "bcRat": ""
     },
@@ -50815,13 +51614,13 @@
       "vlRat": "",
       "bcRat": ""
     },
-    "송도아메리칸타운아이파크": {
-      "buildYear": 2018,
+    "송도코오롱더프라우3단지": {
+      "buildYear": 2012,
       "vlRat": "",
       "bcRat": ""
     },
-    "송도코오롱더프라우3단지": {
-      "buildYear": 2012,
+    "더샵그린워크1차": {
+      "buildYear": 2014,
       "vlRat": "",
       "bcRat": ""
     },
@@ -50832,11 +51631,6 @@
     },
     "롯데캐슬캠퍼스타운": {
       "buildYear": 2016,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "송도SKVIEW": {
-      "buildYear": 2019,
       "vlRat": "",
       "bcRat": ""
     },
@@ -50870,28 +51664,13 @@
       "vlRat": "",
       "bcRat": ""
     },
-    "송도오션파크베르디움": {
-      "buildYear": 2020,
-      "vlRat": "",
-      "bcRat": ""
-    },
     "더샵송도마리나베이": {
       "buildYear": 2020,
       "vlRat": "",
       "bcRat": ""
     },
-    "송도에듀포레푸르지오": {
-      "buildYear": 2016,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "글로벌캠퍼스푸르지오": {
-      "buildYear": 2013,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "송도더샵센트럴시티": {
-      "buildYear": 2018,
+    "송도더샵하버뷰(D14)": {
+      "buildYear": 2011,
       "vlRat": "",
       "bcRat": ""
     },
@@ -50905,18 +51684,13 @@
       "vlRat": "",
       "bcRat": ""
     },
+    "송도웰카운티3단지": {
+      "buildYear": 2010,
+      "vlRat": "",
+      "bcRat": ""
+    },
     "송도더샵그린워크3차(17-1블럭)": {
       "buildYear": 2015,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "송도아트윈푸르지오": {
-      "buildYear": 2015,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "호반써밋송도": {
-      "buildYear": 2023,
       "vlRat": "",
       "bcRat": ""
     },
@@ -50955,23 +51729,8 @@
       "vlRat": "",
       "bcRat": ""
     },
-    "송도웰카운티3단지": {
-      "buildYear": 2010,
-      "vlRat": "",
-      "bcRat": ""
-    },
     "송도풍림아이원3단지": {
       "buildYear": 2005,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "더샵그린워크1차": {
-      "buildYear": 2014,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "송도더샵하버뷰(D14)": {
-      "buildYear": 2011,
       "vlRat": "",
       "bcRat": ""
     },
@@ -50990,11 +51749,6 @@
       "vlRat": "",
       "bcRat": ""
     },
-    "송도더샵하버뷰(D13)": {
-      "buildYear": 2011,
-      "vlRat": "",
-      "bcRat": ""
-    },
     "송도LuxeOceanSKVIEW": {
       "buildYear": 2025,
       "vlRat": "",
@@ -51002,11 +51756,6 @@
     },
     "더샵센트럴파크2": {
       "buildYear": 2011,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "송도SK뷰센트럴": {
-      "buildYear": 2020,
       "vlRat": "",
       "bcRat": ""
     },
@@ -51160,11 +51909,6 @@
       "vlRat": "",
       "bcRat": ""
     },
-    "송도한진해모로": {
-      "buildYear": 2006,
-      "vlRat": "",
-      "bcRat": ""
-    },
     "송도이안": {
       "buildYear": 2006,
       "vlRat": "",
@@ -51190,6 +51934,11 @@
       "vlRat": "",
       "bcRat": ""
     },
+    "반도보라빌리지2": {
+      "buildYear": 2002,
+      "vlRat": "",
+      "bcRat": ""
+    },
     "의왕내손e편한세상": {
       "buildYear": 2012,
       "vlRat": "",
@@ -51197,11 +51946,6 @@
     },
     "인덕원 센트럴 자이 1단지": {
       "buildYear": 2009,
-      "vlRat": "",
-      "bcRat": ""
-    },
-    "반도보라빌리지2": {
-      "buildYear": 2002,
       "vlRat": "",
       "bcRat": ""
     },
@@ -51305,6 +52049,11 @@
       "vlRat": "",
       "bcRat": ""
     },
+    "고덕주공9": {
+      "buildYear": 1985,
+      "vlRat": "181.28",
+      "bcRat": "13.41"
+    },
     "중앙": {
       "buildYear": 2001,
       "vlRat": "",
@@ -51315,6 +52064,11 @@
       "vlRat": "179.99",
       "bcRat": "14.13"
     },
+    "한양": {
+      "buildYear": 1986,
+      "vlRat": "175.45",
+      "bcRat": "15.48"
+    },
     "현대(명일)": {
       "buildYear": 1988,
       "vlRat": "249.72",
@@ -51324,16 +52078,6 @@
       "buildYear": 1986,
       "vlRat": "182.59",
       "bcRat": "17.18"
-    },
-    "고덕주공9": {
-      "buildYear": 1985,
-      "vlRat": "181.28",
-      "bcRat": "13.41"
-    },
-    "한양": {
-      "buildYear": 1986,
-      "vlRat": "175.45",
-      "bcRat": "15.48"
     },
     "래미안솔베뉴": {
       "buildYear": 2019,
@@ -51355,6 +52099,11 @@
       "vlRat": "286.85",
       "bcRat": "21.44"
     },
+    "고덕삼환아파트": {
+      "buildYear": 1987,
+      "vlRat": "186.87",
+      "bcRat": "17.31"
+    },
     "형인허브빌": {
       "buildYear": 2002,
       "vlRat": "297.66",
@@ -51369,6 +52118,11 @@
       "buildYear": 2021,
       "vlRat": "193.31",
       "bcRat": "24.54"
+    },
+    "고덕자이": {
+      "buildYear": 2021,
+      "vlRat": "244.49",
+      "bcRat": "15.83"
     },
     "동아": {
       "buildYear": 1997,
@@ -51390,11 +52144,6 @@
       "vlRat": "177.05",
       "bcRat": "17.96"
     },
-    "고덕자이": {
-      "buildYear": 2021,
-      "vlRat": "244.49",
-      "bcRat": "15.83"
-    },
     "고덕센트럴IPARK": {
       "buildYear": 2019,
       "vlRat": "249.97",
@@ -51404,6 +52153,11 @@
       "buildYear": 2018,
       "vlRat": "249.723",
       "bcRat": "22.068"
+    },
+    "성원상떼빌": {
+      "buildYear": 2003,
+      "vlRat": "",
+      "bcRat": ""
     },
     "명지캐럿(108동)": {
       "buildYear": 2006,
@@ -51469,11 +52223,6 @@
       "buildYear": 2004,
       "vlRat": "254.2",
       "bcRat": "14.26"
-    },
-    "성원상떼빌": {
-      "buildYear": 2003,
-      "vlRat": "",
-      "bcRat": ""
     },
     "그린나래(430-35)": {
       "buildYear": 2019,
@@ -51785,6 +52534,11 @@
       "vlRat": "217.21",
       "bcRat": "14.74"
     },
+    "위례 센트로엘": {
+      "buildYear": 2016,
+      "vlRat": "209.93",
+      "bcRat": "18.05"
+    },
     "플로리체위례": {
       "buildYear": 2015,
       "vlRat": "218.19",
@@ -51799,11 +52553,6 @@
       "buildYear": 2022,
       "vlRat": "229.94",
       "bcRat": "18.78"
-    },
-    "위례 센트로엘": {
-      "buildYear": 2016,
-      "vlRat": "209.93",
-      "bcRat": "18.05"
     },
     "위례로제비앙": {
       "buildYear": 2021,
@@ -51880,6 +52629,21 @@
       "vlRat": "218.49",
       "bcRat": "19.21"
     },
+    "미주": {
+      "buildYear": 1996,
+      "vlRat": "139.66",
+      "bcRat": "19.96"
+    },
+    "호반써밋더프라임": {
+      "buildYear": 2023,
+      "vlRat": "199.96",
+      "bcRat": "14.7"
+    },
+    "시흥금강펜테리움오션베이": {
+      "buildYear": 2023,
+      "vlRat": "199.97",
+      "bcRat": "14.03"
+    },
     "시화MTV호반써밋더퍼스트오션": {
       "buildYear": 2022,
       "vlRat": "199.43",
@@ -51914,11 +52678,6 @@
       "buildYear": 2023,
       "vlRat": "199.955",
       "bcRat": "16.90241"
-    },
-    "시흥금강펜테리움오션베이": {
-      "buildYear": 2023,
-      "vlRat": "199.97",
-      "bcRat": "14.03"
     },
     "보성": {
       "buildYear": 1998,
@@ -51955,11 +52714,6 @@
       "vlRat": "129.42",
       "bcRat": "20.83"
     },
-    "미주": {
-      "buildYear": 1996,
-      "vlRat": "139.66",
-      "bcRat": "19.96"
-    },
     "화성": {
       "buildYear": 1997,
       "vlRat": "158.91",
@@ -51989,11 +52743,6 @@
       "buildYear": 1998,
       "vlRat": "119.52",
       "bcRat": "20.98"
-    },
-    "호반써밋더프라임": {
-      "buildYear": 2023,
-      "vlRat": "199.96",
-      "bcRat": "14.7"
     },
     "건영5": {
       "buildYear": 2002,
